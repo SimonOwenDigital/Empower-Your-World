@@ -1,3 +1,11 @@
+J01 Make AI Adoption Safe- PUBLIC, Correction (19 December 2026)
+
+Six PDFs now carry corrected legal wording: the Journey Deck, the M10 and M15 Knowledge Editions, and the M10, M11 and M15 Reference summaries. Nothing else in the pack has changed. If you downloaded it before this date, please download it again.
+
+SHA-256: 3bee48964a4ad9cc81c603301b476bbf85a0f12d0039cee216ea1e7b5b20c122
+
+---
+
 J01 Make AI Adoption Safe- PUBLIC, Release J01 v2.1.2
 
 Release 2.1.2 (4 November 2026) changes nothing in the PUBLIC pack. It made the SELF and Workshop packs print properly on A4. The PUBLIC download, and its SHA-256, are the same as in release 2.1.1 below. J01 release 2.2, on the same day, added an after-the-workshop layer for Workshop participants; PUBLIC is unchanged there too.
